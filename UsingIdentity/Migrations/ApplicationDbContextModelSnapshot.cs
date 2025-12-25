@@ -8,7 +8,7 @@ using UsingIdentity.Data;
 
 #nullable disable
 
-namespace UsingIdentity.Data.Migrations
+namespace UsingIdentity.Migrations
 {
     [DbContext(typeof(ApplicationDbContext))]
     partial class ApplicationDbContextModelSnapshot : ModelSnapshot
